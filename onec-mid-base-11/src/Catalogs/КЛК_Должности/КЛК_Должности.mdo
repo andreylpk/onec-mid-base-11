@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="faa76ffb-cac1-4b24-bc6a-26f99871a748">
+  <producedTypes>
+    <objectType typeId="9903a243-f4b7-414e-a66b-ceb02e1d3f66" valueTypeId="ac591a3d-ee0a-495a-b9d9-48e5a9a33335"/>
+    <refType typeId="73237886-90fe-4a89-8fe4-26a406eb30c5" valueTypeId="95ff2eeb-16d2-4da4-b801-de06e93db1bf"/>
+    <selectionType typeId="3b55019d-af69-4cd3-87a7-8da0f65f355b" valueTypeId="4deb7a45-6ac3-47a6-acc2-dee47466902e"/>
+    <listType typeId="93775af9-5e3e-40ae-a137-e8ad861ba42f" valueTypeId="d147c390-d9b6-4496-aada-2ed4a6617aa7"/>
+    <managerType typeId="e2b78e3c-af63-4aaf-b16b-66d7f05f665f" valueTypeId="dae8011e-4857-4714-8207-a5c8dfdc421d"/>
+  </producedTypes>
+  <name>КЛК_Должности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Должности (КЛК)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.КЛК_Должности.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.КЛК_Должности.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Должность</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Должности</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
